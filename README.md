@@ -13,7 +13,7 @@ Ships as a CLI, a Python API (`scan_text`, `scan_email`) and a composite GitHub 
 ## Links
 
 - Dev.to — https://dev.to/qkrgusdn1
-- X — https://x.com/hyunwoop_
+- X — <https://x.com/hyunwoop_>
 - Postmortem — [How an MCP maintainer caught 2 false positives in my prompt-injection filter (and the 0.1.1 fix)](https://dev.to/qkrgusdn1/how-an-mcp-maintainer-caught-2-false-positives-in-my-prompt-injection-filter-and-the-011-fix-p2h)
 
 ## Elsewhere
